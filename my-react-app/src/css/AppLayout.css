@@ -1,0 +1,33 @@
+/* #root {
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+} */
+
+.navbar {
+  display: flex;
+
+  justify-content: space-between;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 60px;
+  background-color: #c8e3ff;
+  padding: 0 20px;
+
+  align-items: center;
+}
+
+.navbar a {
+  color: #007bff;
+  margin: 6px;
+  font-size: 82%;
+}
+
+.navbar a.active {
+  font-weight: bold;
+  color: #0c4b8f;
+}
